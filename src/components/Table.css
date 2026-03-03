@@ -1,0 +1,79 @@
+/* Update the respective class names */
+.loanForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.amount-heading {
+  color: #432371;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 10px;
+  padding-right: 5px;
+  padding-bottom: 10px;
+}
+
+.amount-input {
+  width: 60%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  border: 3px solid blue;
+  transition: background-color 0.3s;
+}
+
+.amount-input:focus {
+  outline: none;
+  background-color: #e8e8e8;
+}
+
+/* Table Styles */
+.result {
+  width: 85%;
+  padding-top: 20px;
+  margin-top: 20px;
+  /* border-collapse: collapse; */
+  overflow-x: scroll;
+  font-size: 18px;
+  margin: auto;
+}
+
+.table-header {
+  background-color: #e4ffeb;
+}
+
+.table-header,
+.table-data {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid rgb(156, 156, 156);
+}
+
+#highlight {
+  background-color: sandybrown;
+  font-size: 24px;
+  color: blue;
+}
+
+/* Media Query */
+@media only screen and (min-width: 600px) {
+  .amount-input {
+    width: 400px;
+  }
+
+  .result{
+    width: 60%;
+    font-size: 16px;
+  }
+
+  #highlight{
+    font-size: 20px;
+  }
+
+  .loanForm {
+    flex-direction: row;
+  }
+}
